@@ -43,10 +43,10 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 
 ##  Toolbox
 
-- **ML:** PyTorch, Kaggle (T4 ×2 — see: research philosophy)
+- **ML:** PyTorch
 - **Papers:** LaTeX
-- **Languages:** Python · C · Luau (yes the Roblox one it's how the game dev started) · JavaScript · HTML · Bash
-- **Currently learning:** higher-level mathematics the kind my repos keep reaching for. The repos only cover the applied side so far.
+- **Languages:** Python · C · Luau · JavaScript · HTML · Bash
+- **Currently learning:** higher-level mathematics. The repos only cover the applied side so far.
 
 ##  Beyond ML
 
@@ -54,11 +54,4 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 - Front-end builds for my school
 - Cybersecurity
 
-<!--  Contact section coming soon — I'm building in public, but not *that* public yet. -->
 
----
-
-<div align="center">
-  <img src="https://ghstats.dev" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=Feonixid&theme=midnight-purple&hide_border=true" alt="Streak stats" />
-</div>
