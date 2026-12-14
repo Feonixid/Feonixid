@@ -31,6 +31,8 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 - Curvature-Grokking → [10.5281/zenodo.22666518](https://doi.org/10.5281/zenodo.22666518)
 - Exterior-Memory → [10.5281/zenodo.22546354](https://doi.org/10.5281/zenodo.22546354)
 - Self-Calibrating Gradient Tuning → [10.5281/zenodo.22666544](https://doi.org/10.5281/zenodo.22666544)
+- Router-Drift → [10.5281/zenodo.25166962](https://doi.org/10.5281/zenodo.25166962)
+- HSDP → [10.5281/zenodo.25166902](https://doi.org/10.5281/zenodo.25166902)
 
 
  A flagship project exists. It's staying private until I reveal it.
