@@ -3,8 +3,7 @@
 </div>
 
 <h3 align="center">Status: doing nothing about my sleep.</h3>
-
-<p align="center"> The Balkans &nbsp;·&nbsp;  English · Albanian · Greek</p>
+mc
 
 ---
 
@@ -12,7 +11,7 @@
 
 I'm **Feonixid** (Laerti Shabani) — a student and an independent ML researcher.Everything I build is connected by one simple thread: **AI**. I want to understand how intelligence emerges from training and move the needle closer to **AGI** one small step at a time.
 
-My entire lab is two Kaggle T4s fortunately.
+My entire lab is finally a 16gb 5060 ti.
 
 ##  Research
 
@@ -20,6 +19,7 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 
 | Repo | The question it asks | The answer so far |
 |---|---|---|
+| [PTPT](https://github.com/Feonixid/PTPT) | Can we train 1.58-bit ternary language models from scratch without FP32/BF16 master weights or Adam optimizer | Yes using Ternary-Annealing. |
 | [Curvature-Grokking](https://github.com/Feonixid/Curvature-Grokking) | Does the commutator defect *cause* grokking? | Yes — causally, and asymmetrically. |
 | [Exterior-Memory](https://github.com/Feonixid/Exterior-Memory) | When does skew-symmetric wedge memory help? | Not for recall (60/60 losses). Fine for aggregation. |
 | [Router-Drift](https://github.com/Feonixid/Router-Drift) | Does explicit router supervision stop catastrophic forgetting in MoE? | No. Diagnosed exactly why, proposed a partial fix. |
@@ -27,9 +27,11 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 | [Self-Calibrating Gradient Tuning](https://github.com/Feonixid/Self-Calibrating-Gradient-Tuning-for-LLMs) | Should every token get the same gradient signal? | No. SGT reallocates per token, no proxy model needed. |
 
 ###  DOIs
+- PTPT → [10.5281/zenodo.25166927](https://doi.org/10.5281/zenodo.25166927)
 - Curvature-Grokking → [10.5281/zenodo.22666518](https://doi.org/10.5281/zenodo.22666518)
 - Exterior-Memory → [10.5281/zenodo.22546354](https://doi.org/10.5281/zenodo.22546354)
 - Self-Calibrating Gradient Tuning → [10.5281/zenodo.22666544](https://doi.org/10.5281/zenodo.22666544)
+
 
  A flagship project exists. It's staying private until I reveal it.
 
