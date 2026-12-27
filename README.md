@@ -27,7 +27,7 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 | [Self-Calibrating Gradient Tuning](https://github.com/Feonixid/Self-Calibrating-Gradient-Tuning-for-LLMs) | Should every token get the same gradient signal? | No. SGT reallocates per token, no proxy model needed. |
 
 ###  DOIs
-- PTPT → [10.5281/zenodo.25166927](https://doi.org/10.5281/zenodo.25166927)
+- PTPT → [10.5281/zenodo.25643096](https://doi.org/10.5281/zenodo.25643096)
 - Curvature-Grokking → [10.5281/zenodo.22666518](https://doi.org/10.5281/zenodo.22666518)
 - Exterior-Memory → [10.5281/zenodo.22546354](https://doi.org/10.5281/zenodo.22546354)
 - Self-Calibrating Gradient Tuning → [10.5281/zenodo.22666544](https://doi.org/10.5281/zenodo.22666544)
