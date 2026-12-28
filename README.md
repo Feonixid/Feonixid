@@ -28,9 +28,9 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 | [Self-Calibrating Gradient Tuning](https://github.com/Feonixid/Self-Calibrating-Gradient-Tuning-for-LLMs) | Should every token get the same gradient signal? | No. SGT reallocates per token, no proxy model needed. |
 
 ###  DOIs
-- QuantumHomoNet → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25729141.svg)](https://doi.org/10.5281/zenodo.25729141)
-- PTPT → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643096.svg)](https://doi.org/10.5281/zenodo.25643096)
-- Curvature-Grokking → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22666518.svg)](https://doi.org/10.5281/zenodo.22666518)
+- QuantumHomoNet → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25729502.svg)](https://doi.org/10.5281/zenodo.25729502)
+- PTPT → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25731136.svg)](https://doi.org/10.5281/zenodo.25731136)
+- Curvature-Grokking → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25731870.svg)](https://doi.org/10.5281/zenodo.25731870)
 - Exterior-Memory → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22546354.svg)](https://doi.org/10.5281/zenodo.22546354)
 - Self-Calibrating Gradient Tuning → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22666544.svg)](https://doi.org/10.5281/zenodo.22666544)
 - Router-Drift → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166962.svg)](https://doi.org/10.5281/zenodo.25166962)
