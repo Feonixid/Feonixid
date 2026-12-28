@@ -19,6 +19,7 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 
 | Repo | The question it asks | The answer so far |
 |---|---|---|
+| [QuantumHomoNet](https://github.com/Feonixid/QuantumHomoNet) | Testing if quantum-native operations can learn hidden math rules from scratch. | Yes — via projective discovery and unitary stability. |
 | [PTPT](https://github.com/Feonixid/PTPT) | Can we train 1.58-bit ternary language models from scratch without FP32/BF16 master weights or Adam optimizer | Yes using Ternary-Annealing. |
 | [Curvature-Grokking](https://github.com/Feonixid/Curvature-Grokking) | Does the commutator defect *cause* grokking? | Yes — causally, and asymmetrically. |
 | [Exterior-Memory](https://github.com/Feonixid/Exterior-Memory) | When does skew-symmetric wedge memory help? | Not for recall (60/60 losses). Fine for aggregation. |
@@ -27,6 +28,7 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 | [Self-Calibrating Gradient Tuning](https://github.com/Feonixid/Self-Calibrating-Gradient-Tuning-for-LLMs) | Should every token get the same gradient signal? | No. SGT reallocates per token, no proxy model needed. |
 
 ###  DOIs
+- QuantumHomoNet → [10.5281/zenodo.25729141](https://doi.org/10.5281/zenodo.25729141)
 - PTPT → [10.5281/zenodo.25643096](https://doi.org/10.5281/zenodo.25643096)
 - Curvature-Grokking → [10.5281/zenodo.22666518](https://doi.org/10.5281/zenodo.22666518)
 - Exterior-Memory → [10.5281/zenodo.22546354](https://doi.org/10.5281/zenodo.22546354)
