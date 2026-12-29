@@ -28,13 +28,13 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 | [Self-Calibrating Gradient Tuning](https://github.com/Feonixid/Self-Calibrating-Gradient-Tuning-for-LLMs) | Should every token get the same gradient signal? | No. SGT reallocates per token, no proxy model needed. |
 
 ### DOIs
-- QuantumHomoNet → [![DOI](<BASE>25729502-blue)](<DOI>25729502)
-- PTPT → [![DOI](<BASE>25731136-blue)](<DOI>25731136)
-- Curvature-Grokking → [![DOI](<BASE>25731870-blue)](<DOI>25731870)
-- Exterior-Memory → [![DOI](<BASE>22546354-blue)](<DOI>22546354)
-- Self-Calibrating Gradient Tuning → [![DOI](<BASE>22666544-blue)](<DOI>22666544)
-- Router-Drift → [![DOI](<BASE>25166962-blue)](<DOI>25166962)
-- HSDP → [![DOI](<BASE>25166902-blue)](<DOI>25166902)
+- QuantumHomoNet → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25729502-blue)](https://doi.org/10.5281/zenodo.25729502)
+- PTPT → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25731136-blue)](https://doi.org/10.5281/zenodo.25731136)
+- Curvature-Grokking → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25731870-blue)](https://doi.org/10.5281/zenodo.25731870)
+- Exterior-Memory → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22546354-blue)](https://doi.org/10.5281/zenodo.22546354)
+- Self-Calibrating Gradient Tuning → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22666544-blue)](https://doi.org/10.5281/zenodo.22666544)
+- Router-Drift → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25166962-blue)](https://doi.org/10.5281/zenodo.25166962)
+- HSDP → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25166902-blue)](https://doi.org/10.5281/zenodo.25166902)
 
 
  A flagship project exists. It's staying private until I reveal it.
