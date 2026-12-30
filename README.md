@@ -34,7 +34,7 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 - Exterior-Memory → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22546354-blue)](https://doi.org/10.5281/zenodo.22546354)
 - Self-Calibrating Gradient Tuning → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22666544-blue)](https://doi.org/10.5281/zenodo.22666544)
 - Router-Drift → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.10.5281/zenodo.25794797-blue)](https://doi.org/10.5281/zenodo.25794797)
-- HSDP → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25166902-blue)](https://doi.org/10.5281/zenodo.25166902)
+- HSDP → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25796672-blue)](https://doi.org/10.5281/zenodo.25796672)
 
 
  A flagship project exists. It's staying private until I reveal it.
