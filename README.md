@@ -33,7 +33,7 @@ Every project ships with code, raw per-seed results, and a single canonical repr
 - Curvature-Grokking → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25731870-blue)](https://doi.org/10.5281/zenodo.25731870)
 - Exterior-Memory → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22546354-blue)](https://doi.org/10.5281/zenodo.22546354)
 - Self-Calibrating Gradient Tuning → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22666544-blue)](https://doi.org/10.5281/zenodo.22666544)
-- Router-Drift → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25166962-blue)](https://doi.org/10.5281/zenodo.25166962)
+- Router-Drift → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.10.5281/zenodo.25794797-blue)](https://doi.org/10.5281/zenodo.25794797)
 - HSDP → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25166902-blue)](https://doi.org/10.5281/zenodo.25166902)
 
 
